@@ -1,0 +1,34 @@
+title: Mina's GitHub Blog
+description: GitHub Pages와 Just the Docs로 운영하는 블로그
+theme: just-the-docs
+url: https://sesme100.github.io
+baseurl: /blog20260425
+
+lang: ko-KR
+timezone: Asia/Seoul
+
+permalink: pretty
+search_enabled: true
+heading_anchors: true
+nav_enabled: true
+
+aux_links:
+  GitHub Repository:
+    - https://github.com/sesme100/blog20260425
+
+nav_external_links:
+  - title: GitHub Profile
+    url: https://github.com/sesme100
+
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: default
+      nav_exclude: true
+
+footer_content: "Copyright &copy; 2026 Mina."
